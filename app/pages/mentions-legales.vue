@@ -28,7 +28,7 @@ useHead({
             <li><strong>Nom commercial :</strong> {{ siteConfig.brand }}</li>
             <li><strong>Exploitant :</strong> {{ siteConfig.founder.legalName }}, {{ siteConfig.legal.status }}</li>
             <li><strong>Directeur de publication :</strong> {{ siteConfig.founder.legalName }}</li>
-            <li><strong>Adresse :</strong> {{ siteConfig.legal.address }}</li>
+            <li><strong>Localisation :</strong> {{ siteConfig.legal.location }} — France</li>
             <li><strong>SIREN :</strong> {{ siteConfig.legal.siren }}</li>
             <li><strong>SIRET :</strong> {{ siteConfig.legal.siret }}</li>
             <li><strong>Code APE :</strong> {{ siteConfig.legal.ape }}</li>

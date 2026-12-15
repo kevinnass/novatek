@@ -30,10 +30,18 @@ const currentYear = getCurrentYear()
             {{ siteConfig.tagline }}
           </p>
           <p class="mt-4 text-sm text-grey-light">
-            {{ siteConfig.legal.address }}
+            {{ siteConfig.legal.location }} — France
           </p>
           <p class="mt-2 font-mono text-xs text-grey-light">
-            E-mail : {{ siteConfig.contact.email }}
+            E-mail :
+            <a
+              v-if="siteConfig.contact.emailHref"
+              :href="siteConfig.contact.emailHref"
+              class="text-cyan hover:underline"
+            >
+              {{ siteConfig.contact.email }}
+            </a>
+            <span v-else>{{ siteConfig.contact.email }}</span>
           </p>
         </div>
 
@@ -79,7 +87,7 @@ const currentYear = getCurrentYear()
           </div>
 
           <div>
-            <p class="label-mono mb-4 text-cyan">Légal & Liens</p>
+            <p class="label-mono mb-4 text-cyan">Légal</p>
             <ul class="space-y-2.5 text-sm">
               <li>
                 <NuxtLink
@@ -96,20 +104,6 @@ const currentYear = getCurrentYear()
                 >
                   Politique de confidentialité
                 </NuxtLink>
-              </li>
-              <li v-for="social in siteConfig.socials" :key="social.label">
-                <a
-                  v-if="social.href"
-                  :href="social.href"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-grey-light transition-colors hover:text-white"
-                >
-                  {{ social.label }}
-                </a>
-                <span v-else class="text-grey-light/70">
-                  {{ social.label }} ({{ social.placeholder }})
-                </span>
               </li>
             </ul>
           </div>

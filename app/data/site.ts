@@ -25,7 +25,7 @@ export const siteConfig = {
   },
   legal: {
     status: 'Entrepreneur individuel (micro-entreprise), activité libérale non réglementée (BNC)',
-    address: '35 bis rue Hébert, 91310 Leuville-sur-Orge',
+    location: 'Île-de-France',
     siren: '134 119 007',
     siret: '134 119 007 00018',
     ape: '6201Z — Programmation informatique',
@@ -44,17 +44,13 @@ export const siteConfig = {
   },
   contact: {
     domain: '[À CONFIRMER: nom de domaine]',
-    email: '[À CONFIRMER: adresse e-mail]',
-    emailHref: null as string | null,
+    email: 'nassarakevin@gmail.com',
+    emailHref: 'mailto:nassarakevin@gmail.com' as string | null,
     responseDelay: '1 jour ouvré',
     bookingUrl: null as string | null,
     availability: 'Disponible à partir de janvier 2027',
   },
-  socials: [
-    { label: 'LinkedIn', href: null, placeholder: '[À CONFIRMER: profil LinkedIn]' },
-    { label: 'GitHub', href: null, placeholder: '[À CONFIRMER: profil GitHub]' },
-    { label: 'Malt', href: null, placeholder: '[À CONFIRMER: profil Malt]' },
-  ] satisfies SocialLink[],
+  socials: [] as SocialLink[],
   navigation: [
     { label: 'Services', to: '/services' },
     { label: 'Réalisations', to: '/realisations' },

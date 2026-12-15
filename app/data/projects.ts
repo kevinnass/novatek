@@ -29,7 +29,7 @@ export const projects: ProjectItem[] = [
       'Synchronisation entre extension navigateur, état client (Pinia) et base Supabase',
     ],
     stack: ['Nuxt 4', 'Vue 3', 'TypeScript', 'Tailwind', 'Pinia', 'Supabase', 'Groq (LLaMA 3.1)', 'Vercel'],
-    liveUrl: null,
+    liveUrl: 'https://job-tracker-opal-ten.vercel.app',
     screenshot: null,
   },
   {
@@ -65,8 +65,8 @@ export const projects: ProjectItem[] = [
       'Structuration éditoriale orientée usages et navigation mobile',
       'Conception produit issue d’une expérience terrain à Barcelone',
     ],
-    stack: ['[À CONFIRMER: stack exacte]'],
-    liveUrl: null,
+    stack: ['Vue.js', '[À CONFIRMER: stack complète]'],
+    liveUrl: 'https://github.com/PierreCompagnonEpitech/bcn-student-life',
     screenshot: null,
   },
 ]

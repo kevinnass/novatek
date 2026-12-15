@@ -128,26 +128,6 @@ const experiences = [
                 {{ siteConfig.contact.availability }}
               </p>
             </div>
-
-            <div class="mt-5 border-t border-line-light pt-5">
-              <p class="label-mono text-blue">Profils</p>
-              <ul class="mt-3 space-y-2 text-sm">
-                <li v-for="social in siteConfig.socials" :key="social.label">
-                  <a
-                    v-if="social.href"
-                    :href="social.href"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="text-blue underline"
-                  >
-                    {{ social.label }}
-                  </a>
-                  <span v-else class="text-grey-body">
-                    {{ social.label }} : {{ social.placeholder }}
-                  </span>
-                </li>
-              </ul>
-            </div>
           </UiBaseCard>
         </aside>
       </div>

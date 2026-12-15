@@ -9,6 +9,9 @@ Ce fichier liste tout ce qui reste à confirmer ou fournir pour mettre le site N
 - [x] Hébergeur : Vercel.
 - [x] Prestataire e-mail : Brevo.
 - [x] Délai de réponse affiché : 1 jour ouvré.
+- [x] Adresse e-mail publique : `nassarakevin@gmail.com`.
+- [x] Liens LinkedIn, GitHub, Malt et adresse postale retirés du site public selon demande.
+- [x] URLs ajoutées : JobTracker (`https://job-tracker-opal-ten.vercel.app`) et Bcn-Student-Life (`https://github.com/PierreCompagnonEpitech/bcn-student-life`).
 - [x] Logos de base présents dans `public/logo/` (`symbole.png`, `favicon-32.png`, `apple-touch-icon-180.png`, `logo-vertical.png`).
 
 ## Bloquants avant mise en ligne
@@ -16,18 +19,16 @@ Ce fichier liste tout ce qui reste à confirmer ou fournir pour mettre le site N
 | # | Information | Où elle apparaît | Statut |
 |---|---|---|---|
 | 1 | Nom de domaine exact | `app/data/site.ts`, `.env` (`NUXT_PUBLIC_SITE_URL`), canonical, OG, sitemap | `[À CONFIRMER]` |
-| 2 | Adresse e-mail publique | `app/data/site.ts` (footer, contact, CTA, mentions légales, confidentialité) | `[À CONFIRMER]` |
-| 3 | Téléphone hébergeur (Vercel) | `app/data/site.ts` → `app/pages/mentions-legales.vue` | `[À CONFIRMER]` |
-| 4 | Médiateur de la consommation | `app/data/site.ts` → `app/pages/mentions-legales.vue` | `[À DÉSIGNER]` |
-| 5 | URL live des 3 projets | `app/data/projects.ts` → `/realisations` et `/realisations/[slug]` | `[À CONFIRMER]` |
-| 6 | Captures d’écran des 3 projets | `public/images/projects/` + `app/data/projects.ts` | `[À CONFIRMER]` |
-| 7 | Stack exacte de `Bcn-Student-Life` | `app/data/projects.ts` → `/realisations/bcn-student-life` | `[À CONFIRMER]` |
-| 8 | Lockup horizontal SVG transparent | Header, image OG (optionnel, `symbole.png` + texte en place) | `[À CONFIRMER]` |
-| 9 | Portrait de Kevin (optionnel) | `app/data/site.ts` → `app/pages/a-propos.vue` | `[À CONFIRMER]` |
-| 10 | Liens LinkedIn, GitHub, Malt | `app/data/site.ts` (footer, `/a-propos`, `/contact`, JSON-LD `sameAs`) | `[À CONFIRMER]` |
-| 11 | Lien de prise de rendez-vous (Cal.com, Calendly…) | `app/data/site.ts` → `app/pages/contact.vue` (masqué tant que `null`) | `[À CONFIRMER]` |
-| 12 | Modalités de paiement détaillées | `app/data/pricing.ts` → `app/pages/tarifs.vue` | `[À CONFIRMER]` |
-| 13 | Périmètre exact « Ce qui n’est pas inclus » | `app/pages/tarifs.vue` | `[À CONFIRMER]` |
+| 2 | Téléphone hébergeur (Vercel) | `app/data/site.ts` → `app/pages/mentions-legales.vue` | `[À CONFIRMER]` |
+| 3 | Médiateur de la consommation | `app/data/site.ts` → `app/pages/mentions-legales.vue` | `[À DÉSIGNER]` |
+| 4 | URL live de `Gallery-La` | `app/data/projects.ts` → `/realisations/gallery-la` | `[À CONFIRMER]` |
+| 5 | Captures d’écran des 3 projets | `public/images/projects/` + `app/data/projects.ts` | `[À CONFIRMER]` |
+| 6 | Stack complète de `Bcn-Student-Life` | `app/data/projects.ts` → `/realisations/bcn-student-life` (`Vue.js` renseigné) | `[À CONFIRMER]` |
+| 7 | Lockup horizontal SVG transparent | Header, image OG (optionnel, `symbole.png` + texte en place) | `[À CONFIRMER]` |
+| 8 | Portrait de Kevin (optionnel) | `app/data/site.ts` → `app/pages/a-propos.vue` | `[À CONFIRMER]` |
+| 9 | Lien de prise de rendez-vous (Cal.com, Calendly…) | `app/data/site.ts` → `app/pages/contact.vue` (masqué tant que `null`) | `[À CONFIRMER]` |
+| 10 | Modalités de paiement détaillées | `app/data/pricing.ts` → `app/pages/tarifs.vue` | `[À CONFIRMER]` |
+| 11 | Périmètre exact « Ce qui n’est pas inclus » | `app/pages/tarifs.vue` | `[À CONFIRMER]` |
 
 ## Vérifications légales & qualité avant publication
 

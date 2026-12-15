@@ -26,9 +26,7 @@ useJsonLd({
       description: siteConfig.tagline,
       address: {
         '@type': 'PostalAddress',
-        streetAddress: '35 bis rue Hébert',
-        postalCode: '91310',
-        addressLocality: 'Leuville-sur-Orge',
+        addressRegion: 'Île-de-France',
         addressCountry: 'FR',
       },
       founder: {

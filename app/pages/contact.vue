@@ -57,7 +57,7 @@ useBreadcrumbJsonLd([
 
               <div>
                 <p class="font-medium text-ink">Localisation</p>
-                <p>{{ siteConfig.legal.address }}</p>
+                <p>{{ siteConfig.legal.location }}</p>
                 <p class="mt-1 text-xs">À distance partout en France, déplacements en Île-de-France.</p>
               </div>
 
@@ -67,26 +67,6 @@ useBreadcrumbJsonLd([
                 </UiBaseButton>
               </div>
             </div>
-          </UiBaseCard>
-
-          <UiBaseCard surface="light">
-            <p class="label-mono text-blue">Réseaux</p>
-            <ul class="mt-4 space-y-2.5 text-sm">
-              <li v-for="social in siteConfig.socials" :key="social.label">
-                <a
-                  v-if="social.href"
-                  :href="social.href"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-blue underline"
-                >
-                  {{ social.label }}
-                </a>
-                <span v-else class="text-grey-body">
-                  {{ social.label }} : {{ social.placeholder }}
-                </span>
-              </li>
-            </ul>
           </UiBaseCard>
         </aside>
       </div>

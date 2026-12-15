@@ -25,8 +25,8 @@ useHead({
         <div>
           <h2 class="font-display text-2xl font-semibold text-ink">1. Responsable du traitement</h2>
           <p class="mt-3">
-            {{ siteConfig.founder.legalName }} ({{ siteConfig.brand }}), domicilié au
-            {{ siteConfig.legal.address }}. Contact : {{ siteConfig.contact.email }}.
+            {{ siteConfig.founder.legalName }} ({{ siteConfig.brand }}), basé en
+            {{ siteConfig.legal.location }}. Contact : {{ siteConfig.contact.email }}.
           </p>
         </div>
 

@@ -3,7 +3,7 @@ import { siteConfig } from '~/data/site'
 </script>
 
 <template>
-  <section class="section-pad bg-ink text-white">
+  <section class="section-pad border-t border-line-dark bg-ink text-white">
     <div class="container-novatek">
       <div class="rounded-card border border-line-dark bg-ink-2 p-8 sm:p-12 lg:p-16">
         <div class="mx-auto max-w-2xl text-center">

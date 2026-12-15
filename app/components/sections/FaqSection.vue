@@ -9,20 +9,20 @@ function toggle(index: number) {
 </script>
 
 <template>
-  <section class="section-pad border-t border-line-light bg-sand text-ink">
+  <section class="section-pad border-t border-line-dark bg-ink text-white">
     <div class="container-novatek">
       <UiSectionHeading
         eyebrow="Questions fréquentes"
         title="Les questions à se poser avant de commencer"
-        surface="light"
+        surface="dark"
       />
 
-      <div class="mt-12 divide-y divide-line-light border-y border-line-light">
+      <div class="mt-12 divide-y divide-line-dark border-y border-line-dark">
         <div v-for="(item, index) in faqItems" :key="item.question" class="py-5">
           <button
             :id="`faq-btn-${index}`"
             type="button"
-            class="flex w-full items-center justify-between gap-4 py-1 text-left font-display text-lg font-semibold text-ink transition-colors hover:text-blue sm:text-xl"
+            class="flex w-full items-center justify-between gap-4 py-1 text-left font-display text-lg font-semibold text-white transition-colors hover:text-cyan sm:text-xl"
             :aria-expanded="openIndex === index"
             :aria-controls="`faq-panel-${index}`"
             @click="toggle(index)"
@@ -30,7 +30,7 @@ function toggle(index: number) {
             <span>{{ item.question }}</span>
             <Icon
               :name="openIndex === index ? 'lucide:minus' : 'lucide:plus'"
-              class="h-5 w-5 shrink-0 text-blue"
+              class="h-5 w-5 shrink-0 text-cyan"
               aria-hidden="true"
             />
           </button>
@@ -40,7 +40,7 @@ function toggle(index: number) {
             :id="`faq-panel-${index}`"
             role="region"
             :aria-labelledby="`faq-btn-${index}`"
-            class="mt-3 pr-8 text-[15px] leading-relaxed text-grey-body"
+            class="mt-3 pr-8 text-[15px] leading-relaxed text-grey-light"
           >
             {{ item.answer }}
           </div>

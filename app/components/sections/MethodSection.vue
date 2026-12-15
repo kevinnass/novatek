@@ -3,12 +3,12 @@ import { siteConfig } from '~/data/site'
 </script>
 
 <template>
-  <section class="section-pad bg-sand text-ink">
+  <section class="section-pad border-t border-line-dark bg-ink text-white">
     <div class="container-novatek">
       <UiSectionHeading
         eyebrow="Comment je travaille"
         title="Un cadre simple, des livraisons visibles"
-        surface="light"
+        surface="dark"
       />
 
       <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -18,12 +18,12 @@ import { siteConfig } from '~/data/site'
           class="reveal"
           :data-reveal-delay="index * 60"
         >
-          <UiBaseCard surface="light" class="h-full">
-            <span class="label-mono text-blue">{{ step.step }}</span>
-            <h3 class="mt-3 font-display text-xl font-semibold text-ink">
+          <UiBaseCard surface="dark" class="h-full">
+            <span class="label-mono text-cyan">{{ step.step }}</span>
+            <h3 class="mt-3 font-display text-xl font-semibold text-white">
               {{ step.title }}
             </h3>
-            <p class="mt-3 text-[15px] leading-relaxed text-grey-body">
+            <p class="mt-3 text-[15px] leading-relaxed text-grey-light">
               {{ step.description }}
             </p>
           </UiBaseCard>

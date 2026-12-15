@@ -3,13 +3,13 @@ import { homeServices } from '~/data/services'
 </script>
 
 <template>
-  <section class="section-pad bg-sand text-ink">
+  <section class="section-pad border-t border-line-dark bg-ink text-white">
     <div class="container-novatek">
       <UiSectionHeading
         eyebrow="Ce que je fais"
         title="Trois façons de travailler ensemble"
         subtitle="Du cadrage d’un besoin à la maintenance d’un produit en production."
-        surface="light"
+        surface="dark"
       />
 
       <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -24,7 +24,7 @@ import { homeServices } from '~/data/services'
       </div>
 
       <div class="mt-10">
-        <UiArrowLink to="/services" surface="light">
+        <UiArrowLink to="/services" surface="dark">
           Voir toutes les offres et le cadrage
         </UiArrowLink>
       </div>

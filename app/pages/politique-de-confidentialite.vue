@@ -20,10 +20,12 @@ useHead({
       </div>
     </section>
 
-    <section class="section-pad bg-sand text-ink">
-      <div class="container-novatek max-w-3xl space-y-10 text-[15px] leading-relaxed text-grey-body">
+    <section class="section-pad border-t border-line-dark bg-ink text-white">
+      <div class="container-novatek max-w-3xl space-y-10 text-[15px] leading-relaxed text-grey-light">
         <div>
-          <h2 class="font-display text-2xl font-semibold text-ink">1. Responsable du traitement</h2>
+          <h2 class="font-display text-2xl font-semibold text-white">
+            1. Responsable du traitement
+          </h2>
           <p class="mt-3">
             {{ siteConfig.founder.legalName }} ({{ siteConfig.brand }}), basé en
             {{ siteConfig.legal.location }}. Contact : {{ siteConfig.contact.email }}.
@@ -31,7 +33,7 @@ useHead({
         </div>
 
         <div>
-          <h2 class="font-display text-2xl font-semibold text-ink">2. Données collectées</h2>
+          <h2 class="font-display text-2xl font-semibold text-white">2. Données collectées</h2>
           <p class="mt-3">
             Via le formulaire de contact, les données suivantes sont collectées : nom, adresse
             e-mail, entreprise (optionnel), fourchette budgétaire et message.
@@ -39,7 +41,9 @@ useHead({
         </div>
 
         <div>
-          <h2 class="font-display text-2xl font-semibold text-ink">3. Finalités et base légale</h2>
+          <h2 class="font-display text-2xl font-semibold text-white">
+            3. Finalités et base légale
+          </h2>
           <p class="mt-3">
             Ces données sont utilisées exclusivement pour répondre à votre demande, établir un devis
             et assurer le suivi de la relation commerciale. La base légale est votre consentement
@@ -48,7 +52,9 @@ useHead({
         </div>
 
         <div>
-          <h2 class="font-display text-2xl font-semibold text-ink">4. Destinataires et sous-traitants</h2>
+          <h2 class="font-display text-2xl font-semibold text-white">
+            4. Destinataires et sous-traitants
+          </h2>
           <p class="mt-3">
             Les données sont destinées à {{ siteConfig.founder.legalName }} et transmises via le
             prestataire d’envoi d’e-mails {{ siteConfig.legal.emailProvider }}. Elles ne sont jamais
@@ -57,7 +63,7 @@ useHead({
         </div>
 
         <div>
-          <h2 class="font-display text-2xl font-semibold text-ink">5. Durée de conservation</h2>
+          <h2 class="font-display text-2xl font-semibold text-white">5. Durée de conservation</h2>
           <p class="mt-3">
             Les données issues du formulaire de contact sont conservées pendant 12 mois après le
             dernier échange, sauf obligation légale contraire. [À CONFIRMER]
@@ -65,7 +71,7 @@ useHead({
         </div>
 
         <div>
-          <h2 class="font-display text-2xl font-semibold text-ink">6. Vos droits (RGPD)</h2>
+          <h2 class="font-display text-2xl font-semibold text-white">6. Vos droits (RGPD)</h2>
           <p class="mt-3">
             Vous disposez d’un droit d’accès, de rectification, d’effacement, de limitation,
             d’opposition et de portabilité concernant vos données. Pour l’exercer, écrivez à
@@ -75,7 +81,9 @@ useHead({
         </div>
 
         <div>
-          <h2 class="font-display text-2xl font-semibold text-ink">7. Cookies et mesure d’audience</h2>
+          <h2 class="font-display text-2xl font-semibold text-white">
+            7. Cookies et mesure d’audience
+          </h2>
           <p class="mt-3">
             Ce site n’utilise aucun cookie publicitaire ni de traceur intrusif. Lorsque la mesure
             d’audience Plausible est activée, elle fonctionne sans cookie et sans collecte de données
@@ -84,7 +92,9 @@ useHead({
         </div>
 
         <div>
-          <h2 class="font-display text-2xl font-semibold text-ink">8. Transferts hors Union européenne</h2>
+          <h2 class="font-display text-2xl font-semibold text-white">
+            8. Transferts hors Union européenne
+          </h2>
           <p class="mt-3">
             L’hébergement sur Vercel et l’envoi d’e-mails via Brevo peuvent impliquer des
             traitements encadrés par les clauses contractuelles types applicables. [À CONFIRMER]

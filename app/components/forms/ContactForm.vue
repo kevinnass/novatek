@@ -20,8 +20,8 @@ const { form, fieldErrors, status, serverMessage, budgetOptions, submit } = useC
 
     <div class="grid gap-6 sm:grid-cols-2">
       <div>
-        <label for="contact-name" class="block text-sm font-medium text-ink">
-          Nom complet <span class="text-blue" aria-hidden="true">*</span>
+        <label for="contact-name" class="block text-sm font-medium text-white">
+          Nom complet <span class="text-cyan" aria-hidden="true">*</span>
         </label>
         <input
           id="contact-name"
@@ -32,18 +32,18 @@ const { form, fieldErrors, status, serverMessage, budgetOptions, submit } = useC
           autocomplete="name"
           :aria-invalid="Boolean(fieldErrors.name)"
           :aria-describedby="fieldErrors.name ? 'contact-name-error' : undefined"
-          class="mt-2 block w-full rounded-xl border bg-white px-4 py-3 text-ink transition-colors placeholder:text-grey focus:border-blue focus:outline-none"
-          :class="fieldErrors.name ? 'border-red-600' : 'border-line-light'"
+          class="mt-2 block w-full rounded-xl border bg-ink-3 px-4 py-3 text-white transition-colors placeholder:text-grey-light focus:border-cyan focus:outline-none"
+          :class="fieldErrors.name ? 'border-red-500' : 'border-line-dark'"
           placeholder="Votre nom"
         >
-        <p v-if="fieldErrors.name" id="contact-name-error" class="mt-1.5 text-xs text-red-700">
+        <p v-if="fieldErrors.name" id="contact-name-error" class="mt-1.5 text-xs text-red-400">
           {{ fieldErrors.name }}
         </p>
       </div>
 
       <div>
-        <label for="contact-email" class="block text-sm font-medium text-ink">
-          Adresse e-mail <span class="text-blue" aria-hidden="true">*</span>
+        <label for="contact-email" class="block text-sm font-medium text-white">
+          Adresse e-mail <span class="text-cyan" aria-hidden="true">*</span>
         </label>
         <input
           id="contact-email"
@@ -54,11 +54,11 @@ const { form, fieldErrors, status, serverMessage, budgetOptions, submit } = useC
           autocomplete="email"
           :aria-invalid="Boolean(fieldErrors.email)"
           :aria-describedby="fieldErrors.email ? 'contact-email-error' : undefined"
-          class="mt-2 block w-full rounded-xl border bg-white px-4 py-3 text-ink transition-colors placeholder:text-grey focus:border-blue focus:outline-none"
-          :class="fieldErrors.email ? 'border-red-600' : 'border-line-light'"
+          class="mt-2 block w-full rounded-xl border bg-ink-3 px-4 py-3 text-white transition-colors placeholder:text-grey-light focus:border-cyan focus:outline-none"
+          :class="fieldErrors.email ? 'border-red-500' : 'border-line-dark'"
           placeholder="vous@entreprise.fr"
         >
-        <p v-if="fieldErrors.email" id="contact-email-error" class="mt-1.5 text-xs text-red-700">
+        <p v-if="fieldErrors.email" id="contact-email-error" class="mt-1.5 text-xs text-red-400">
           {{ fieldErrors.email }}
         </p>
       </div>
@@ -66,7 +66,7 @@ const { form, fieldErrors, status, serverMessage, budgetOptions, submit } = useC
 
     <div class="grid gap-6 sm:grid-cols-2">
       <div>
-        <label for="contact-company" class="block text-sm font-medium text-ink">
+        <label for="contact-company" class="block text-sm font-medium text-white">
           Entreprise (optionnel)
         </label>
         <input
@@ -77,22 +77,22 @@ const { form, fieldErrors, status, serverMessage, budgetOptions, submit } = useC
           autocomplete="organization"
           :aria-invalid="Boolean(fieldErrors.company)"
           :aria-describedby="fieldErrors.company ? 'contact-company-error' : undefined"
-          class="mt-2 block w-full rounded-xl border bg-white px-4 py-3 text-ink transition-colors placeholder:text-grey focus:border-blue focus:outline-none"
-          :class="fieldErrors.company ? 'border-red-600' : 'border-line-light'"
+          class="mt-2 block w-full rounded-xl border bg-ink-3 px-4 py-3 text-white transition-colors placeholder:text-grey-light focus:border-cyan focus:outline-none"
+          :class="fieldErrors.company ? 'border-red-500' : 'border-line-dark'"
           placeholder="Nom de votre structure"
         >
         <p
           v-if="fieldErrors.company"
           id="contact-company-error"
-          class="mt-1.5 text-xs text-red-700"
+          class="mt-1.5 text-xs text-red-400"
         >
           {{ fieldErrors.company }}
         </p>
       </div>
 
       <div>
-        <label for="contact-budget" class="block text-sm font-medium text-ink">
-          Budget estimé <span class="text-blue" aria-hidden="true">*</span>
+        <label for="contact-budget" class="block text-sm font-medium text-white">
+          Budget estimé <span class="text-cyan" aria-hidden="true">*</span>
         </label>
         <select
           id="contact-budget"
@@ -101,23 +101,23 @@ const { form, fieldErrors, status, serverMessage, budgetOptions, submit } = useC
           required
           :aria-invalid="Boolean(fieldErrors.budget)"
           :aria-describedby="fieldErrors.budget ? 'contact-budget-error' : undefined"
-          class="mt-2 block w-full rounded-xl border bg-white px-4 py-3 text-ink transition-colors focus:border-blue focus:outline-none"
-          :class="fieldErrors.budget ? 'border-red-600' : 'border-line-light'"
+          class="mt-2 block w-full rounded-xl border bg-ink-3 px-4 py-3 text-white transition-colors focus:border-cyan focus:outline-none"
+          :class="fieldErrors.budget ? 'border-red-500' : 'border-line-dark'"
         >
           <option value="" disabled>Sélectionner une fourchette</option>
           <option v-for="option in budgetOptions" :key="option" :value="option">
             {{ option }}
           </option>
         </select>
-        <p v-if="fieldErrors.budget" id="contact-budget-error" class="mt-1.5 text-xs text-red-700">
+        <p v-if="fieldErrors.budget" id="contact-budget-error" class="mt-1.5 text-xs text-red-400">
           {{ fieldErrors.budget }}
         </p>
       </div>
     </div>
 
     <div>
-      <label for="contact-message" class="block text-sm font-medium text-ink">
-        Votre projet ou besoin <span class="text-blue" aria-hidden="true">*</span>
+      <label for="contact-message" class="block text-sm font-medium text-white">
+        Votre projet ou besoin <span class="text-cyan" aria-hidden="true">*</span>
       </label>
       <textarea
         id="contact-message"
@@ -127,11 +127,11 @@ const { form, fieldErrors, status, serverMessage, budgetOptions, submit } = useC
         required
         :aria-invalid="Boolean(fieldErrors.message)"
         :aria-describedby="fieldErrors.message ? 'contact-message-error' : undefined"
-        class="mt-2 block w-full rounded-xl border bg-white px-4 py-3 text-ink transition-colors placeholder:text-grey focus:border-blue focus:outline-none"
-        :class="fieldErrors.message ? 'border-red-600' : 'border-line-light'"
+        class="mt-2 block w-full rounded-xl border bg-ink-3 px-4 py-3 text-white transition-colors placeholder:text-grey-light focus:border-cyan focus:outline-none"
+        :class="fieldErrors.message ? 'border-red-500' : 'border-line-dark'"
         placeholder="Contexte, objectif, délai souhaité..."
       />
-      <p v-if="fieldErrors.message" id="contact-message-error" class="mt-1.5 text-xs text-red-700">
+      <p v-if="fieldErrors.message" id="contact-message-error" class="mt-1.5 text-xs text-red-400">
         {{ fieldErrors.message }}
       </p>
     </div>
@@ -146,17 +146,17 @@ const { form, fieldErrors, status, serverMessage, budgetOptions, submit } = useC
           required
           :aria-invalid="Boolean(fieldErrors.consent)"
           :aria-describedby="fieldErrors.consent ? 'contact-consent-error' : undefined"
-          class="mt-1 h-4 w-4 rounded border-line-light text-blue focus:ring-blue"
+          class="mt-1 h-4 w-4 rounded border-line-dark bg-ink-3 text-blue focus:ring-cyan"
         >
-        <span class="text-sm leading-relaxed text-grey-body">
+        <span class="text-sm leading-relaxed text-grey-light">
           J’accepte que les informations saisies soient utilisées pour répondre à ma demande.
-          <NuxtLink to="/politique-de-confidentialite" class="text-blue underline">
+          <NuxtLink to="/politique-de-confidentialite" class="text-cyan underline">
             Politique de confidentialité
           </NuxtLink>
           .
         </span>
       </label>
-      <p v-if="fieldErrors.consent" id="contact-consent-error" class="mt-1.5 text-xs text-red-700">
+      <p v-if="fieldErrors.consent" id="contact-consent-error" class="mt-1.5 text-xs text-red-400">
         {{ fieldErrors.consent }}
       </p>
     </div>
@@ -170,14 +170,14 @@ const { form, fieldErrors, status, serverMessage, budgetOptions, submit } = useC
     <div aria-live="polite" class="min-h-[24px]">
       <p
         v-if="status === 'success'"
-        class="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-900"
+        class="rounded-xl border border-emerald-500/40 bg-emerald-950/60 px-4 py-3 text-sm text-emerald-200"
       >
         {{ serverMessage }}
       </p>
 
       <p
         v-else-if="status === 'error'"
-        class="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-900"
+        class="rounded-xl border border-red-500/40 bg-red-950/60 px-4 py-3 text-sm text-red-200"
       >
         <template v-if="serverMessage && serverMessage !== 'error'">
           {{ serverMessage }}
@@ -187,7 +187,7 @@ const { form, fieldErrors, status, serverMessage, budgetOptions, submit } = useC
           <a
             v-if="siteConfig.contact.emailHref"
             :href="siteConfig.contact.emailHref"
-            class="font-medium underline"
+            class="font-medium text-cyan underline"
           >
             {{ siteConfig.contact.email }}
           </a>

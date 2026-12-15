@@ -27,12 +27,12 @@ useBreadcrumbJsonLd([
       </div>
     </section>
 
-    <section class="section-pad bg-sand text-ink">
+    <section class="section-pad border-t border-line-dark bg-ink text-white">
       <div class="container-novatek grid gap-12 lg:grid-cols-12">
         <div class="lg:col-span-8">
-          <UiBaseCard surface="light">
+          <UiBaseCard surface="dark">
             <FormsContactForm />
-            <p class="mt-6 border-t border-line-light pt-4 text-xs text-grey-body">
+            <p class="mt-6 border-t border-line-dark pt-4 text-xs text-grey-light">
               Vos données servent uniquement à répondre à votre demande. Elles ne sont ni revendues
               ni utilisées pour du marketing.
             </p>
@@ -40,15 +40,15 @@ useBreadcrumbJsonLd([
         </div>
 
         <aside class="space-y-6 lg:col-span-4">
-          <UiBaseCard surface="light">
-            <p class="label-mono text-blue">Coordonnées directes</p>
-            <div class="mt-4 space-y-4 text-sm text-grey-body">
+          <UiBaseCard surface="dark">
+            <p class="label-mono text-cyan">Coordonnées directes</p>
+            <div class="mt-4 space-y-4 text-sm text-grey-light">
               <div>
-                <p class="font-medium text-ink">E-mail</p>
+                <p class="font-medium text-white">E-mail</p>
                 <a
                   v-if="siteConfig.contact.emailHref"
                   :href="siteConfig.contact.emailHref"
-                  class="text-blue underline"
+                  class="text-cyan underline"
                 >
                   {{ siteConfig.contact.email }}
                 </a>
@@ -56,13 +56,13 @@ useBreadcrumbJsonLd([
               </div>
 
               <div>
-                <p class="font-medium text-ink">Localisation</p>
+                <p class="font-medium text-white">Localisation</p>
                 <p>{{ siteConfig.legal.location }}</p>
                 <p class="mt-1 text-xs">À distance partout en France, déplacements en Île-de-France.</p>
               </div>
 
               <div v-if="siteConfig.contact.bookingUrl" class="pt-2">
-                <UiBaseButton :href="siteConfig.contact.bookingUrl" variant="secondary-light">
+                <UiBaseButton :href="siteConfig.contact.bookingUrl" variant="secondary-dark">
                   Réserver un créneau de 30 min
                 </UiBaseButton>
               </div>

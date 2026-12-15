@@ -3,7 +3,7 @@ import { projects } from '~/data/projects'
 </script>
 
 <template>
-  <section class="section-pad bg-ink text-white">
+  <section class="section-pad border-t border-line-dark bg-ink text-white">
     <div class="container-novatek">
       <UiSectionHeading
         eyebrow="Projets personnels"

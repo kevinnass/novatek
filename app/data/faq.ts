@@ -17,7 +17,7 @@ export const faqItems: FaqItem[] = [
   {
     question: 'Travaillez-vous à distance ?',
     answer:
-      'Oui, partout en France. NOVATEK est basé à Leuville-sur-Orge (91), avec des déplacements ponctuels en Île-de-France.',
+      'Oui, partout en France. NOVATEK est basé à en Ile de France, avec des déplacements ponctuels en Île-de-France.',
   },
   {
     question: 'Pouvez-vous reprendre un projet existant ?',

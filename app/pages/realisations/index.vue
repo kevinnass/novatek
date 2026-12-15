@@ -6,6 +6,11 @@ useSeoMeta({
   description:
     'Trois projets personnels développés de bout en bout : JobTracker, Gallery-La et Bcn-Student-Life.',
 })
+
+useBreadcrumbJsonLd([
+  { name: 'Accueil', path: '/' },
+  { name: 'Réalisations', path: '/realisations' },
+])
 </script>
 
 <template>

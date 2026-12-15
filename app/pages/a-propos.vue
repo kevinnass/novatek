@@ -7,6 +7,11 @@ useSeoMeta({
     'Kevin Nassara, développeur confirmé, diplômé d’EPITECH Paris. Près de trois ans d’expérience en SaaS et en IA en production.',
 })
 
+useBreadcrumbJsonLd([
+  { name: 'Accueil', path: '/' },
+  { name: 'À propos', path: '/a-propos' },
+])
+
 const experiences = [
   {
     company: 'Carviz',

@@ -17,6 +17,27 @@ useSeoMeta({
   title: () => service.value?.seoTitle ?? 'Service | NOVATEK',
   description: () => service.value?.seoDescription ?? '',
 })
+
+useBreadcrumbJsonLd(() => [
+  { name: 'Accueil', path: '/' },
+  { name: 'Services', path: '/services' },
+  { name: service.value?.title ?? 'Service', path: `/services/${slug.value}` },
+])
+
+useJsonLd(() => ({
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: service.value?.title,
+  description: service.value?.seoDescription,
+  provider: {
+    '@type': 'ProfessionalService',
+    name: 'NOVATEK',
+  },
+  areaServed: {
+    '@type': 'Country',
+    name: 'France',
+  },
+}))
 </script>
 
 <template>

@@ -13,6 +13,12 @@ useSeoMeta({
   title: () => `${project.value?.name ?? 'Projet'} — Réalisation | NOVATEK`,
   description: () => project.value?.tagline ?? '',
 })
+
+useBreadcrumbJsonLd(() => [
+  { name: 'Accueil', path: '/' },
+  { name: 'Réalisations', path: '/realisations' },
+  { name: project.value?.name ?? 'Projet', path: `/realisations/${slug.value}` },
+])
 </script>
 
 <template>

@@ -8,6 +8,11 @@ useSeoMeta({
     'Conseil, sites vitrines, applications web et SaaS, intégration IA, maintenance et renfort fullstack. Des prix lisibles, un devis ferme.',
 })
 
+useBreadcrumbJsonLd([
+  { name: 'Accueil', path: '/' },
+  { name: 'Services', path: '/services' },
+])
+
 const families: Array<'Démarrer' | 'Construire' | 'Durer'> = ['Démarrer', 'Construire', 'Durer']
 </script>
 

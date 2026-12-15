@@ -6,6 +6,11 @@ useSeoMeta({
   description:
     'Décrivez votre projet web, SaaS ou IA. Réponse sous 1 jour ouvré, premier échange de 30 minutes.',
 })
+
+useBreadcrumbJsonLd([
+  { name: 'Accueil', path: '/' },
+  { name: 'Contact', path: '/contact' },
+])
 </script>
 
 <template>

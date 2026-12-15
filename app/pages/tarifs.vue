@@ -8,6 +8,11 @@ useSeoMeta({
     'Grille tarifaire indicative : audit 500 €, site vitrine 1 500 €, application web ou SaaS 9 000 €, intégration IA 2 000 €, TMA 70 €/mois, renfort 350 €/jour.',
 })
 
+useBreadcrumbJsonLd([
+  { name: 'Accueil', path: '/' },
+  { name: 'Tarifs', path: '/tarifs' },
+])
+
 const quoteSteps = [
   {
     step: '01',

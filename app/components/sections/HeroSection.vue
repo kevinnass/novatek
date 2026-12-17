@@ -8,15 +8,9 @@ import { siteConfig } from '~/data/site'
 
     <div class="container-novatek relative z-10">
       <div class="mx-auto max-w-4xl text-center">
-        <div class="mb-6 flex flex-wrap items-center justify-center gap-3">
-          <span class="label-mono text-grey-light">Studio indépendant — Île-de-France</span>
-          <UiBaseBadge surface="dark" accent>
-            {{ siteConfig.contact.availability }}
-          </UiBaseBadge>
-        </div>
 
         <h1 class="font-display font-semibold tracking-tight text-white">
-          Applications web, SaaS et <span class="text-cyan">IA</span> sur mesure
+          Developpez votre activité sur le web 
         </h1>
 
         <p class="mx-auto mt-6 max-w-2xl text-[1.0625rem] leading-relaxed text-grey-light sm:text-[1.125rem]">
